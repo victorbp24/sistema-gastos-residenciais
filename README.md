@@ -59,7 +59,7 @@ Crie um arquivo `.env` na raiz do projeto com base no arquivo de exemplo `.env.e
 cp .env.example .env
 
 ```
-Esse comando irá buildar e subir todos os serviços necessários.
+Em seguida, edite o arquivo .env e ajuste as variáveis de ambiente conforme necessário (como credenciais do banco de dados e configurações da aplicação).
 
 ### 3. Subir os containers
 
