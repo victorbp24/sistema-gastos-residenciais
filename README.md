@@ -51,7 +51,17 @@ git clone https://github.com/victorbp24/sistema-gastos-residenciais
 cd sistema-gastos-residenciais
 ```
 
-### 2. Subir os containers
+### 3. Configurar o arquivo de ambiente (.env)
+
+Crie um arquivo `.env` na raiz do projeto com base no arquivo de exemplo `.env.example`:
+
+```bash
+cp .env.example .env
+
+```
+Esse comando irá buildar e subir todos os serviços necessários.
+
+### 3. Subir os containers
 
 ```bash
 docker compose up -d --build
@@ -60,14 +70,14 @@ docker compose up -d --build
 Esse comando irá buildar e subir todos os serviços necessários.
 
 
-### 3. Acessar a aplicação
+### 4. Acessar a aplicação
 
 Frontend: http://localhost:3000
 Backend: http://localhost:5000
 Swagger Doc: http://localhost:5000/swagger
 
 
-### 4. Parar a aplicação
+### 5. Parar a aplicação
 ```bash
 docker compose down
 ```
