@@ -1,0 +1,32 @@
+# ========================
+# Backend (.NET)
+# ========================
+
+.env
+# Compilados
+backend/bin/
+backend/obj/
+
+# Arquivos de configuração sensíveis
+backend/*.user
+backend/*.suo
+backend/*.env
+
+# Logs
+backend/*.log
+
+# Publish
+backend/publish/
+
+# ========================
+# Frontend (React)
+# ========================
+frontend/node_modules/
+frontend/package-lock.json
+frontend/.env
+
+# ========================
+# Arquivos de sistema
+# ========================
+.DS_Store
+Thumbs.db
